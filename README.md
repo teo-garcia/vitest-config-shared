@@ -8,8 +8,7 @@
 [![npm](https://img.shields.io/npm/v/@teo-garcia/vitest-config-shared?color=blue)](https://www.npmjs.com/package/@teo-garcia/vitest-config-shared)
 [![Vitest](https://img.shields.io/badge/Vitest-4-6E9F18?logo=vitest&logoColor=white)](https://vitest.dev)
 
-Part of the [@teo-garcia/templates](https://github.com/teo-garcia/templates)
-ecosystem
+Part of the [@teo-garcia/stack](https://github.com/teo-garcia/stack) ecosystem
 
 </div>
 
